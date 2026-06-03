@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>YÖGURT — Velvet Luxury Greek Yogurt</title>
+  <meta name="description" content="Experience the velvety richness of YÖGURT. Premium, natural, and crafted for pure indulgence.">
+  
+  <!-- Our fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  
+  <!-- Fonts from code.html -->
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#005313",
+                      "secondary-container": "#91f78e",
+                      "inverse-primary": "#ffb4ab",
+                      "surface-bright": "#f9f9fc",
+                      "outline-variant": "#e7bdb8",
+                      "on-secondary-container": "#00731e",
+                      "primary-fixed-dim": "#ffb4ab",
+                      "surface-tint": "#c00014",
+                      "secondary-fixed": "#94f990",
+                      "inverse-surface": "#2f3133",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1a1c1e",
+                      "surface-container-highest": "#e2e2e5",
+                      "primary": "#ba0013",
+                      "surface-dim": "#dadadc",
+                      "on-secondary-fixed": "#002204",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed": "#e1e3e3",
+                      "on-error": "#ffffff",
+                      "on-primary-container": "#fffafa",
+                      "on-surface": "#1a1c1e",
+                      "on-tertiary-fixed-variant": "#444748",
+                      "inverse-on-surface": "#f0f0f3",
+                      "on-surface-variant": "#5d3f3c",
+                      "background": "#f9f9fc",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#585c5c",
+                      "secondary": "#006e1c",
+                      "surface-container-high": "#e8e8ea",
+                      "primary-fixed": "#ffdad6",
+                      "on-tertiary-fixed": "#191c1d",
+                      "on-primary-fixed-variant": "#93000d",
+                      "surface-container": "#eeeef0",
+                      "tertiary-container": "#717474",
+                      "surface-variant": "#e2e2e5",
+                      "surface-container-low": "#f3f3f6",
+                      "tertiary-fixed-dim": "#c4c7c7",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#f9fbfb",
+                      "outline": "#926f6b",
+                      "primary-container": "#e31e24",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#410002",
+                      "secondary-fixed-dim": "#78dc77",
+                      "surface": "#f9f9fc"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "container-max": "1280px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "label-md": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                               }
+                      ],
+                      "display-lg": [
+                              "56px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "headline-md": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+      </script>
+  
+  <!-- Inline styles from code.html -->
+  <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 40px -10px rgba(93, 63, 60, 0.08);
+        }
+        .bg-creamy {
+            background-color: #F9FBFB;
+        }
+  </style>
+
+  <!-- Our original stylesheet (loaded after to retain body and custom scroll styles) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-creamy text-on-surface antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-logo">YÖGURT</div>
+      <div class="progress-ring-container">
+        <svg class="progress-ring" width="120" height="120">
+          <circle class="progress-ring-circle-bg" stroke="rgba(0, 0, 0, 0.05)" stroke-width="4" fill="transparent" r="50" cx="60" cy="60" />
+          <circle id="progress-circle" class="progress-ring-circle" stroke="#B89047" stroke-width="4" fill="transparent" r="50" cx="60" cy="60" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+        </svg>
+        <span id="loader-percentage" class="loader-percentage">0%</span>
+      </div>
+      <div class="loader-status">Chilling the perfect blend...</div>
+    </div>
+  </div>
+
+  <!-- Main Website Container (Hidden during loading) -->
+  <div id="app" class="app-container" style="display: none;">
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-logo">YÖGURT</div>
+      <div class="nav-links">
+        <a href="#scroll-animation-trigger">Story</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#our-story">Our Story</a>
+        <a href="mailto:hello@yogurt.co" class="btn-nav">Contact Us</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div class="hero-bg-overlay"></div>
+
+      <!-- Decorative Leaves and Strawberries on corners and borders -->
+      <div class="decor-item decor-top-left" style="position: absolute; top: 120px; left: 40px; z-index: 10; pointer-events: none; transition: opacity 0.1s ease, transform 0.1s ease;">
+        <svg viewBox="0 0 120 120" width="80" height="80">
+          <path d="M20 100 C30 70, 50 60, 90 50 C70 75, 50 85, 20 100 Z" fill="#78B87D" transform="rotate(-25 50 75)" />
+          <path d="M60 40 C72 40, 85 48, 85 68 C85 88, 72 100, 60 104 C48 100, 35 88, 35 68 C35 48, 48 40, 60 40 Z" fill="#E31E24" />
+          <circle cx="52" cy="56" r="1.5" fill="#FFE5A3" />
+          <circle cx="68" cy="56" r="1.5" fill="#FFE5A3" />
+          <circle cx="60" cy="68" r="1.5" fill="#FFE5A3" />
+          <circle cx="48" cy="80" r="1.5" fill="#FFE5A3" />
+          <circle cx="72" cy="80" r="1.5" fill="#FFE5A3" />
+          <!-- Calyx -->
+          <path d="M60 40 C64 48, 76 44, 76 44 C68 48, 64 52, 60 44 C56 52, 52 48, 44 44 C44 44, 56 48, 60 40 Z" fill="#4B8C51" />
+          <path d="M60 40 Q60 30 64 28" stroke="#4B8C51" stroke-width="3" stroke-linecap="round" fill="none" />
+        </svg>
+      </div>
+
+      <div class="decor-item decor-top-right" style="position: absolute; top: 120px; right: 40px; z-index: 10; pointer-events: none; transform: scaleX(-1); transition: opacity 0.1s ease, transform 0.1s ease;">
+        <svg viewBox="0 0 120 120" width="80" height="80">
+          <path d="M20 100 C30 70, 50 60, 90 50 C70 75, 50 85, 20 100 Z" fill="#78B87D" transform="rotate(-25 50 75)" />
+          <path d="M60 40 C72 40, 85 48, 85 68 C85 88, 72 100, 60 104 C48 100, 35 88, 35 68 C35 48, 48 40, 60 40 Z" fill="#E31E24" />
+          <circle cx="52" cy="56" r="1.5" fill="#FFE5A3" />
+          <circle cx="68" cy="56" r="1.5" fill="#FFE5A3" />
+          <circle cx="60" cy="68" r="1.5" fill="#FFE5A3" />
+          <circle cx="48" cy="80" r="1.5" fill="#FFE5A3" />
+          <circle cx="72" cy="80" r="1.5" fill="#FFE5A3" />
+          <path d="M60 40 C64 48, 76 44, 76 44 C68 48, 64 52, 60 44 C56 52, 52 48, 44 44 C44 44, 56 48, 60 40 Z" fill="#4B8C51" />
+          <path d="M60 40 Q60 30 64 28" stroke="#4B8C51" stroke-width="3" stroke-linecap="round" fill="none" />
+        </svg>
+      </div>
+
+      <div class="decor-item decor-mid-left" style="position: absolute; top: 40%; left: 30px; z-index: 10; pointer-events: none; transition: opacity 0.1s ease, transform 0.1s ease;">
+        <svg viewBox="0 0 100 100" width="55" height="55">
+          <path d="M10 90 C30 60, 50 50, 90 40 C70 65, 50 75, 10 90 Z" fill="#78B87D" />
+          <path d="M10 90 Q40 55 90 40" stroke="#4B8C51" stroke-width="2" fill="none" />
+        </svg>
+      </div>
+
+      <div class="decor-item decor-mid-right" style="position: absolute; top: 45%; right: 30px; z-index: 10; pointer-events: none; transition: opacity 0.1s ease, transform 0.1s ease;">
+        <svg viewBox="0 0 100 100" width="50" height="50">
+          <path d="M50 15 C65 15, 80 25, 80 50 C80 75, 65 90, 50 95 C35 90, 20 75, 20 50 C20 25, 35 15, 50 15 Z" fill="#E31E24" />
+          <circle cx="40" cy="35" r="2" fill="#FFE5A3" />
+          <circle cx="60" cy="35" r="2" fill="#FFE5A3" />
+          <circle cx="50" cy="45" r="2" fill="#FFE5A3" />
+          <circle cx="35" cy="55" r="2" fill="#FFE5A3" />
+          <circle cx="65" cy="55" r="2" fill="#FFE5A3" />
+          <circle cx="50" cy="65" r="2" fill="#FFE5A3" />
+          <path d="M50 15 C55 25, 70 20, 70 20 C60 25, 55 30, 50 20 C45 30, 40 25, 30 20 C30 20, 45 25, 50 15 Z" fill="#4B8C51" />
+        </svg>
+      </div>
+      <div class="hero-content">
+        <span class="hero-tag">Introducing the New Standard</span>
+        <h1 class="hero-title">Pure. Velvet. <br><span class="accent-text">Indulgence.</span></h1>
+        <p class="hero-subtitle">Meticulously strained Greek yogurt crafted with organic, grass-fed milk. A taste that transcends the ordinary.</p>
+        <div class="scroll-indicator">
+          <span class="scroll-text">Scroll to Unveil</span>
+          <div class="scroll-arrow"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Scroll-Driven Animation Section -->
+    <section class="scroll-section" id="scroll-animation-trigger">
+      <div class="sticky-container">
+        <!-- Canvas to draw image frames -->
+        <canvas id="animation-canvas"></canvas>
+        <div class="canvas-shadow-overlay"></div>
+
+        <!-- Sticky Floating Overlays -->
+        <div class="overlay-container">
+          <!-- Slide 1 -->
+          <div class="scroll-card" id="card-1">
+            <span class="card-num">01</span>
+            <h2>Velvety Perfection</h2>
+            <p>Our slow-straining process takes 24 hours longer than commercial yogurts, yielding an exceptionally thick, creamy, and cloud-like texture.</p>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="scroll-card" id="card-2">
+            <span class="card-num">02</span>
+            <h2>Rich Probiotics</h2>
+            <p>Infused with live active cultures, including L. Acidophilus and Bifidus, to support your gut microbiome and digestion.</p>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="scroll-card" id="card-3">
+            <span class="card-num">03</span>
+            <h2>Zero Refined Sugar</h2>
+            <p>Sweetened naturally with a hint of wild clover honey. No artificial sweeteners, preservatives, or thickeners. Ever.</p>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="scroll-card" id="card-4">
+            <span class="card-num">04</span>
+            <h2>Eco-Conscious</h2>
+            <p>Packed in infinitely recyclable glass jars. Good for your body, gentle on the planet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Integrated Sections from code.html (Features, Bento Grid, Testimonials, Newsletter, Footer) -->
+    
+    <!-- Features Section -->
+    <section class="py-24 bg-surface-container-lowest relative z-20" id="benefits">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="text-center mb-16">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Crafted for Wellness</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Every drop is formulated to provide maximum nutrition without compromising on the rich, creamy taste you love.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+          <!-- Feature 1 -->
+          <div class="glass-card rounded-2xl p-8 ambient-shadow hover:-translate-y-2 transition-transform duration-300">
+            <div class="w-16 h-16 rounded-full bg-error-container text-primary flex items-center justify-center mb-6">
+              <span class="material-symbols-outlined text-3xl" data-icon="eco">eco</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Pure Ingredients</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">Sourced from local dairy farms, ensuring zero artificial preservatives and 100% natural goodness.</p>
+          </div>
+          <!-- Feature 2 -->
+          <div class="glass-card rounded-2xl p-8 ambient-shadow hover:-translate-y-2 transition-transform duration-300">
+            <div class="w-16 h-16 rounded-full bg-secondary-container text-secondary flex items-center justify-center mb-6">
+              <span class="material-symbols-outlined text-3xl" data-icon="fitness_center">fitness_center</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-on-surface mb-3">High Protein</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">Packed with essential proteins to fuel your day, perfect for a post-workout recovery or morning boost.</p>
+          </div>
+          <!-- Feature 3 -->
+          <div class="glass-card rounded-2xl p-8 ambient-shadow hover:-translate-y-2 transition-transform duration-300">
+            <div class="w-16 h-16 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center mb-6">
+              <span class="material-symbols-outlined text-3xl" data-icon="monitor_weight">monitor_weight</span>
+            </div>
+            <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Low Fat (0.3%)</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">Enjoy the creamy texture without the guilt. Our specialized process keeps the fat content to an absolute minimum.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Showcase (Bento Grid) -->
+    <section class="py-24 bg-surface-container-low" id="our-story">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter auto-rows-[300px]">
+          <!-- Main Focus Card -->
+          <div class="lg:col-span-8 lg:row-span-2 glass-card rounded-[2rem] p-10 relative overflow-hidden flex flex-col justify-end ambient-shadow group">
+            <div class="absolute inset-0 z-0">
+              <img alt="Close up macro shot of fresh sliced strawberries splashing into creamy white milk. High speed photography capturing droplets. Bright, clean, studio lighting with a high-key light mode aesthetic. Professional food photography style." class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80" data-alt="Close up macro shot of fresh sliced strawberries splashing into creamy white milk. High speed photography capturing droplets. Bright, clean, studio lighting with a high-key light mode aesthetic. Professional food photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACMRRCj8B2FanEhupKVSpIQNdFrh5MLTG41uTIq1wgC_xtpq_eRS1Vhd6V-FiNS6KTrRUqBnUonqKiUZ_ABTuH0ui2LyKQYT7T2na4C3W0Iqd-PeLymCUdpqpmrUSdo5q6rP-TGRxJcS3GlB5c4YOikhfODh-SZw33JL16JeE4q5RqOCENRQ3VW8uHDXiLkTPtgVQxBFdXaMiQOqhXNvcv3xp9qCAH7LtkdBSwSz3a9-T7QO9k_wxjxZh0kZau7ICTDtlKyH1fuJg"/>
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-lowest via-surface-lowest/80 to-transparent"></div>
+            </div>
+            <div class="relative z-10 max-w-xl">
+              <span class="inline-block px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-md text-label-md mb-4 shadow-sm">The Secret</span>
+              <h2 class="font-display-lg text-display-lg text-on-surface mb-4">Real Strawberry Infusion</h2>
+              <p class="font-body-lg text-body-lg text-on-surface-variant">We don't use syrups. We steep real, sun-ripened strawberries in our milk for 24 hours to extract genuine flavor and natural color.</p>
+            </div>
+          </div>
+          <!-- Secondary Card 1 -->
+          <div class="lg:col-span-4 lg:row-span-1 glass-card rounded-[2rem] p-8 ambient-shadow flex flex-col justify-center items-center text-center bg-error-container/30 border-none">
+            <span class="material-symbols-outlined text-5xl text-primary mb-4" data-icon="local_drink">local_drink</span>
+            <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Silky Texture</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">Micro-filtered for an unbelievably smooth mouthfeel.</p>
+          </div>
+          <!-- Secondary Card 2 -->
+          <div class="lg:col-span-4 lg:row-span-1 glass-card rounded-[2rem] p-8 ambient-shadow relative overflow-hidden group border-none bg-surface-bright">
+            <div class="absolute inset-0 bg-primary/5 transition-opacity duration-300 group-hover:opacity-0"></div>
+            <div class="relative z-10 h-full flex flex-col justify-between">
+              <div class="flex justify-between items-start">
+                <h3 class="font-headline-md text-headline-md text-on-surface">Sustainable <br/>Packaging</h3>
+                <span class="material-symbols-outlined text-primary bg-error-container p-2 rounded-full" data-icon="recycling">recycling</span>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface-variant mt-4">100% recyclable bottles made from plant-based materials.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section class="py-24 bg-surface-container-lowest">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-16">Loved by Thousands</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+          <!-- Testimonial 1 -->
+          <div class="p-8 rounded-2xl bg-surface-container-low text-left border border-outline-variant/30 ambient-shadow">
+            <div class="flex text-primary mb-4">
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+            </div>
+            <p class="font-body-lg text-body-lg text-on-surface mb-6">"Absolutely incredible. It tastes exactly like fresh strawberries and cream, but it's light enough to drink every day."</p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-on-tertiary-fixed">SJ</div>
+              <div>
+                <p class="font-label-md text-label-md text-on-surface">Sarah Jenkins</p>
+                <p class="font-body-md text-body-md text-on-surface-variant text-sm">Verified Buyer</p>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="p-8 rounded-2xl bg-surface-container-low text-left border border-outline-variant/30 ambient-shadow">
+            <div class="flex text-primary mb-4">
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+            </div>
+            <p class="font-body-lg text-body-lg text-on-surface mb-6">"The 0.3% fat claim is wild because it feels so rich. This is now a staple in my morning routine."</p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center font-bold text-on-secondary-container">MR</div>
+              <div>
+                <p class="font-label-md text-label-md text-on-surface">Mark Roberts</p>
+                <p class="font-body-md text-body-md text-on-surface-variant text-sm">Fitness Enthusiast</p>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="p-8 rounded-2xl bg-surface-container-low text-left border border-outline-variant/30 ambient-shadow md:col-span-2 lg:col-span-1">
+            <div class="flex text-primary mb-4">
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+              <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+            </div>
+            <p class="font-body-lg text-body-lg text-on-surface mb-6">"Finally, a strawberry milk that isn't sickly sweet. The natural flavor really shines through. Highly recommend!"</p>
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-on-primary-fixed">EL</div>
+              <div>
+                <p class="font-label-md text-label-md text-on-surface">Emily Chen</p>
+                <p class="font-body-md text-body-md text-on-surface-variant text-sm">Food Blogger</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-24 bg-primary text-on-primary relative overflow-hidden">
+      <!-- Background graphic -->
+      <div class="absolute inset-0 opacity-10 flex justify-center items-center pointer-events-none">
+        <span class="material-symbols-outlined text-[30rem]" data-icon="water_drop">water_drop</span>
+      </div>
+      <div class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop text-center relative z-10">
+        <h2 class="font-display-lg text-display-lg mb-6">Stay Fresh</h2>
+        <p class="font-body-lg text-body-lg text-primary-fixed mb-10 opacity-90">Join our newsletter to get exclusive offers, new flavor announcements, and 10% off your first order.</p>
+        <form class="flex flex-col sm:flex-row gap-4 justify-center max-w-xl mx-auto">
+          <input class="w-full sm:w-2/3 px-6 py-4 rounded-full bg-surface-lowest text-on-surface border-none focus:ring-4 focus:ring-error-container outline-none font-body-md text-body-md shadow-inner" placeholder="Enter your email" required="" type="email"/>
+          <button class="w-full sm:w-auto px-8 py-4 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md hover:bg-on-surface transition-colors shadow-lg whitespace-nowrap" type="submit">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="w-full pt-20 pb-12 bg-surface-container-lowest border-t border-outline-variant/20">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+          <!-- Col 1: Brand -->
+          <div class="lg:col-span-2">
+            <a class="font-headline-sm text-headline-md font-bold text-primary block mb-6" href="#">
+              YÖGURT
+            </a>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-6">
+              Meticulously crafted Greek yogurt and premium strawberry milk, strained to velvety perfection. Pure indulgence, naturally.
+            </p>
+            <!-- Social Icons -->
+            <div class="flex gap-4">
+              <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
+              </a>
+              <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter" class="w-10 h-10 rounded-full border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <!-- Col 2: Products -->
+          <div>
+            <h4 class="font-headline-sm text-sm font-bold text-on-surface tracking-wider uppercase mb-6">Collections</h4>
+            <ul class="space-y-4">
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Velvet Greek Yogurt</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Strawberry Splash Milk</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Raw Clover Honey</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Seasonal Batch Flavors</a></li>
+            </ul>
+          </div>
+          <!-- Col 3: Sustainability -->
+          <div>
+            <h4 class="font-headline-sm text-sm font-bold text-on-surface tracking-wider uppercase mb-6">Sustainability</h4>
+            <ul class="space-y-4">
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Grass-Fed Dairy</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Zero-Waste Glass Jars</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Local Family Farms</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Carbon Neutral Shipping</a></li>
+            </ul>
+          </div>
+          <!-- Col 4: Help -->
+          <div>
+            <h4 class="font-headline-sm text-sm font-bold text-on-surface tracking-wider uppercase mb-6">Support</h4>
+            <ul class="space-y-4">
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Delivery FAQs</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Store Locator</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Contact Support</a></li>
+              <li><a href="#" class="font-body-md text-on-surface-variant hover:text-primary transition-colors">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-6">
+          <p class="font-body-md text-sm text-on-surface-variant">
+            © 2026 YÖGURT Co. Pure Indulgence. All rights reserved.
+          </p>
+          <div class="flex flex-wrap gap-8">
+            <a class="font-body-md text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+            <a class="font-body-md text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+            <a class="font-body-md text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

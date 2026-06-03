@@ -1,0 +1,8 @@
+# Ignore archives
+*.zip
+
+# Ignore local system/IDE directories
+.gemini/
+scratch/
+.system_generated/
+*.log
